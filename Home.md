@@ -49,7 +49,7 @@ d. Video link
 
 e. Conclusion 
 
-i. What you have learned from the 
+-i. What you have learned from the 
 --- Few things I took away from this ICP was how to create a sequential model and why sometimes additional dense layers can help improve the overall accuracy. Also, why normalizing the data can be key for some models to get the best results. 
-ii. What the challenge you have faced
+-ii. What the challenge you have faced
 --- Still bit confused on how layers work. I think I am having trouble understanding the how to properly input data into different models. 
