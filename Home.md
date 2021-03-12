@@ -46,6 +46,7 @@ Images for question 2 and 3
 
 d. Video link 
 
+- https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2e9234f2-e631-42e4-8a40-ace9015389be
 
 e. Conclusion 
 
