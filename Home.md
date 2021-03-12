@@ -17,7 +17,7 @@ c. Design/ implementation(include screenshots with explanations)
 ![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/2.PNG)
 
 3. Additional dense layers are added and compared with the previous accuracy to determine if it changes. 
-![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/3.PNG) 
+![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/3.1.PNG)
 
 4/5. Looking at the keys after the model is fitted and plotted. 
 ![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/4.PNG)
