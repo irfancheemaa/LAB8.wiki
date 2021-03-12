@@ -12,6 +12,7 @@ b. Objective
 c. Design/ implementation(include screenshots with explanations)
 1. The required packages are loaded. The diabetes dataset is loaded and trained. 
 ![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/1.PNG)
+![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/1.PNG)
 
 2. Sequential model is created and the X_train and y_train is passed in. No additional dense layers are added. The model is compiled accuracy calculated. 
 ![](https://github.com/irfancheemaa/LAB8/blob/main/screenshots/2.PNG)
